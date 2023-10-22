@@ -29,21 +29,21 @@ Ex:----/Items/...
 
 === Client CSharp Code Here ===
 ./ClientProject
-----/ClientSource/... <== Code files go here
+----/ClientSource/...
 ----/LinuxClient.csproj
 ----/OSXClient.csproj
 ----/WindowsClient.csproj
 
 === Server CSharp Code Here ===
 ./ServerProject
-----/ServerSource/... <== Code files go here
+----/ServerSource/...
 ----/LinuxServer.csproj
 ----/OSXServer.csproj
 ----/WindowsServer.csproj
 
 === Shared CSharp Code Here ===
 ./SharedProject
-----/SharedSource/... <== Code files go here
+----/SharedSource/...
 
 ./Refs
 ----/Linux/Barotrauma.dll
@@ -185,7 +185,10 @@ This part is optional and only to be used if your mod relies on the assemblies/c
     <Server>Standard</Server>
     <Client>Standard</Client>
     <Dependencies>
-        <Dependency></Dependency>
+        <Dependency>
+			<SteamWorkshopId><!--ID goes here--></SteamWorkshopId>
+			<PackageName<!--Name goes here-->></PackageName>
+		</Dependency>
     </Dependencies>
 </RunConfig>
 ```
