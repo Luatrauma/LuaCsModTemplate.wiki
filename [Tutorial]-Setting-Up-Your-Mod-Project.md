@@ -29,21 +29,21 @@ Ex:----/Items/...
 
 === Client CSharp Code Here ===
 ./ClientProject
-----/ClientSource/...
+----/ClientSource/... <== Code files go here
 ----/LinuxClient.csproj
 ----/OSXClient.csproj
 ----/WindowsClient.csproj
 
 === Server CSharp Code Here ===
 ./ServerProject
-----/ServerSource/...
+----/ServerSource/... <== Code files go here
 ----/LinuxServer.csproj
 ----/OSXServer.csproj
 ----/WindowsServer.csproj
 
 === Shared CSharp Code Here ===
 ./SharedProject
-----/SharedSource/...
+----/SharedSource/... <== Code files go here
 
 ./Refs
 ----/Linux/Barotrauma.dll
