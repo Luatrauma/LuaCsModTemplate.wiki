@@ -191,6 +191,7 @@ This part is optional and only to be used if your mod relies on the assemblies/c
     <Client>Standard</Client>
     <Dependencies>
         <Dependency>
+			<!-- You do not need both of these, the SteamWorkshopId is usually enough -->
 			<SteamWorkshopId><!--ID goes here--></SteamWorkshopId>
 			<PackageName<!--Name goes here-->></PackageName>
 		</Dependency>
